@@ -5,6 +5,15 @@
 
 The kit is versioned by date: `YYYY.MM.N`, where `N` counts the releases in that month from 0.
 
+## 2026.12.0
+
+Built on Bladewell 1.5.7.
+
+- The chat you can add takes a picture's `width` and `height`, so the conversation keeps room for it while it loads instead of jumping. Striped progress bars animate without repainting each frame. Both clear a Lighthouse warning.
+- Your agent knows how to load the larger widgets' JavaScript only on pages that use them, if Lighthouse lists "Reduce unused JavaScript".
+- Laravel, Symfony, Guzzle and Laravel MCP are updated for this week's security advisories.
+- An app made from an earlier kit gets this with `composer update`, then `php artisan boost:update` to refresh the agent rules.
+
 ## 2026.11.10
 
 Built on Bladewell 1.5.6.
