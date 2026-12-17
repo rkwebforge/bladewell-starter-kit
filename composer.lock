@@ -4,8 +4,83 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "04d71143ff4fb4543276a35da2e50b80",
+    "content-hash": "0001da66b4c3c99116377abfc10a677d",
     "packages": [
+        {
+            "name": "bladewell/bladewell",
+            "version": "v1.5.7",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/rkwebforge/bladewell.git",
+                "reference": "9e1634053821ce2fd0f28eb74d0879ff9a4873e3"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/rkwebforge/bladewell/zipball/9e1634053821ce2fd0f28eb74d0879ff9a4873e3",
+                "reference": "9e1634053821ce2fd0f28eb74d0879ff9a4873e3",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/console": "^12.0|^13.0",
+                "illuminate/filesystem": "^12.0|^13.0",
+                "illuminate/support": "^12.0|^13.0",
+                "laravel/prompts": "^0.3",
+                "php": "^8.3"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Bladewell\\BladewellServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Bladewell\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Krishnaprasad R",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Copy-paste Blade + Tailwind v4 widgets for Laravel. The installer copies the source into your app; you own it from there.",
+            "homepage": "https://www.bladewellui.com",
+            "keywords": [
+                "Forms",
+                "blade",
+                "blade-components",
+                "components",
+                "datepicker",
+                "laravel",
+                "livewire",
+                "tailwindcss",
+                "ui-components",
+                "widgets"
+            ],
+            "support": {
+                "docs": "https://www.bladewellui.com/docs/installation",
+                "issues": "https://github.com/rkwebforge/bladewell/issues",
+                "source": "https://github.com/rkwebforge/bladewell"
+            },
+            "funding": [
+                {
+                    "url": "https://buymeacoffee.com/rk_prasad",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/sponsors/rkwebforge",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-17T13:39:51+00:00"
+        },
         {
             "name": "brick/math",
             "version": "1.0.0",
@@ -6242,81 +6317,6 @@
         }
     ],
     "packages-dev": [
-        {
-            "name": "bladewell/bladewell",
-            "version": "v1.5.6",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/rkwebforge/bladewell.git",
-                "reference": "2c368094e697bfb321831a8e88fb08250740cd05"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/rkwebforge/bladewell/zipball/2c368094e697bfb321831a8e88fb08250740cd05",
-                "reference": "2c368094e697bfb321831a8e88fb08250740cd05",
-                "shasum": ""
-            },
-            "require": {
-                "illuminate/console": "^12.0|^13.0",
-                "illuminate/filesystem": "^12.0|^13.0",
-                "illuminate/support": "^12.0|^13.0",
-                "laravel/prompts": "^0.3",
-                "php": "^8.3"
-            },
-            "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "Bladewell\\BladewellServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Bladewell\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Krishnaprasad R",
-                    "role": "Developer"
-                }
-            ],
-            "description": "Copy-paste Blade + Tailwind v4 widgets for Laravel. The installer copies the source into your app; you own it from there.",
-            "homepage": "https://www.bladewellui.com",
-            "keywords": [
-                "Forms",
-                "blade",
-                "blade-components",
-                "components",
-                "datepicker",
-                "laravel",
-                "livewire",
-                "tailwindcss",
-                "ui-components",
-                "widgets"
-            ],
-            "support": {
-                "docs": "https://www.bladewellui.com/docs/installation",
-                "issues": "https://github.com/rkwebforge/bladewell/issues",
-                "source": "https://github.com/rkwebforge/bladewell"
-            },
-            "funding": [
-                {
-                    "url": "https://buymeacoffee.com/rk_prasad",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/sponsors/rkwebforge",
-                    "type": "github"
-                }
-            ],
-            "time": "2026-11-24T07:50:41+00:00"
-        },
         {
             "name": "composer/semver",
             "version": "3.6.0",
